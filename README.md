@@ -3,6 +3,7 @@
 An AI-powered exam monitoring system that automatically detects cheating behaviors in examination rooms using Computer Vision, Pose Estimation, and Deep Learning.
 
 > Scientific research project (4/2024) — [VietAIMEM/Detect_Cheating_Room](https://github.com/VietAIMEM/Detect_Cheating_Room)
+> **The data I’ve pushed to Hugging Face:** [vietkemmai/data_detect_cheating_room](https://huggingface.co/datasets/vietkemmai/data_detect_cheating_room)
 
 ## Overview
 
